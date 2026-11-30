@@ -2,3 +2,9 @@ The treebank is licensed under the Creative Commons License Attribution-NonComme
 
 The complete license text is available at:
 https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en
+
+Disclaimer: For a brief time in November 2026, the official UD 2.19 release in Lindat
+(http://hdl.handle.net/11234/1-6316) wrongly indicated the license of this treebank
+as CC BY-SA 4.0. The cause of the error was not on Lindat's part and Lindat bears
+no responsibility for the wrong license being applied by users who downloaded the
+incorrect package.
